@@ -50,7 +50,7 @@ First screen: hero, one sentence that says what it is, badges, then the download
 - `<details>` for what few readers need; headings in sentence case.
 - A table of contents once the page is long (a flagship, roughly four screens or more): one centered line of links, or a short nested list.
 - Symbols allowed in READMEs: ✔️ and ❌ in compatibility tables, and the personality touches below.
-- Personality, now and then, one or two per README and not on every project: a ✔ line of facts under the title (`Packet-based ✔ Folia ✔ Versions 1.19.4 - 26.3 ✔`), a single "Leave a ⭐ if you like this library :octocat:" line near the top or the footer, a wink in a caption. They are what makes a page feel like a person made it, so they come from the project's tone, never as a fixed slot.
+- Personality, rarely: roughly one README in three gets one touch, most get none, and a revision never adds one just because it is allowed. Pick at most one per README: a ✔ line of facts under the title (`Packet-based ✔ Folia ✔ Versions 1.19.4 - 26.3 ✔`), a single "Leave a ⭐ if you like this library :octocat:" line near the top or the footer, a wink in a caption. They are what makes a page feel like a person made it, so they come from the project's tone, never as a fixed slot.
 
 A project whose output is visual (an image service, a theme, a particle library) shows a gallery of that output instead of describing it, with the parameters in `<details>`. When the product is a 3D model, one real ```stl block is the point, not decoration.
 
