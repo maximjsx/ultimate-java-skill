@@ -1,0 +1,13 @@
+{
+  "name": "ultimate-java-skill",
+  "owner": {
+    "name": "maximjsx"
+  },
+  "plugins": [
+    {
+      "name": "ultimate-java",
+      "source": "./",
+      "description": "Clean, modern Java that does not read like AI wrote it. Includes Minecraft plugin guidance."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "ultimate-java",
+  "description": "Clean, modern Java that does not read like AI wrote it. Includes Minecraft plugin guidance for Paper, Spigot and Folia.",
+  "version": "0.1.0",
+  "author": {
+    "name": "maximjsx"
+  },
+  "license": "MIT",
+  "keywords": ["java", "clean-code", "minecraft", "paper", "spigot", "skill"]
+}
