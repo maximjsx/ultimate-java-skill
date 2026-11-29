@@ -72,10 +72,10 @@ Test behavior, not implementation. Names that state the fact, exact assertions, 
 
 ## Writing around the code
 
-- Keyboard characters only: no em or en dashes, middle dots, arrows, curly quotes, `…`, emojis or decorative symbols (`◆ ★ ➤ ▶ ✔`) in code, comments, commits, logs, docs, chat messages or scoreboards, unless the project already uses that exact symbol. The normal hyphen `-` is fine everywhere.
+- Keyboard characters only: no em or en dashes, middle dots, arrows, curly quotes, `…`, emojis or decorative symbols (`◆ ★ ➤ ▶ ✔`) in code, comments, commits, logs, docs, chat messages or scoreboards, unless the project already uses that exact symbol. READMEs have a few exceptions, listed in references/readme.md. The normal hyphen `-` is fine everywhere.
 - No hype words ("seamless", "robust", "powerful", "leverage", "comprehensive"), no "..., ensuring X" tails, no "This commit adds". In chat: no "I hope this helps", no claims like "fully tested" or "no breaking changes" unless you checked.
 - Commits: match `git log`; otherwise Conventional Commits, lowercase imperative: `fix(scoreboard): remove battle bus line if everyone left`. Each commit builds and includes its tests. Versioning and details: [references/commits.md](references/commits.md).
-- READMEs only when asked, and never with invented links, stats or features: [references/readme.md](references/readme.md).
+- READMEs only when asked. Sized to what the project has to say, with a look designed for this project (banner, headings, badges, diagrams, 3D models), never with invented links, stats or features: [references/readme.md](references/readme.md).
 
 ## Minecraft
 
