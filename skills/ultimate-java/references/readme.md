@@ -54,6 +54,8 @@ First screen: hero, one sentence that says what it is, badges, then the download
 
 A project whose output is visual (an image service, a theme, a particle library) shows a gallery of that output instead of describing it, with the parameters in `<details>`. When the product is a 3D model, one real ```stl block is the point, not decoration.
 
+A logo or banner the author already made beats a generated one: keep it as the hero and take the palette from it.
+
 ## Features without the AI look
 
 The default AI feature list, six bullets of **Bold label**: a long sentence with every detail, is the most recognizable pattern there is. Pick a shape that fits the content instead:
