@@ -28,6 +28,8 @@ claude.ai: zip `skills/ultimate-java` and upload it under Settings > Capabilitie
 
 Other tools: load the folder if they support [Agent Skills](https://agentskills.io), otherwise paste `SKILL.md` into `AGENTS.md` or `.cursor/rules`.
 
+READMEs with banners, buttons and diagrams come from the companion skill [ultimate-readme](https://github.com/maximjsx/ultimate-readme-skill); this one keeps only the basic rules for them.
+
 ## Example
 
 <details>
@@ -109,7 +111,6 @@ LuckPerms, Velocity, Adventure, Caffeine, JavaPoet, Retrofit, JUnit and others a
 - [`testing.md`](skills/ultimate-java/references/testing.md): test names, assertions, fakes over mocks
 - [`lombok.md`](skills/ultimate-java/references/lombok.md): which Lombok annotations to use
 - [`commits.md`](skills/ultimate-java/references/commits.md): commit messages, versioning, log messages
-- [`readme.md`](skills/ultimate-java/references/readme.md): how to write a README
 - [`ai-tells.md`](skills/ultimate-java/references/ai-tells.md): things that make code look AI-written
 - [`minecraft.md`](skills/ultimate-java/references/minecraft.md): threading, wiring, config, commands, text
 - [`minigames.md`](skills/ultimate-java/references/minigames.md): rounds, arenas and cleaning up after them

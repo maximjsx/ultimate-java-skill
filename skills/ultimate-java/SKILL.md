@@ -72,10 +72,10 @@ Test behavior, not implementation. Names that state the fact, exact assertions, 
 
 ## Writing around the code
 
-- Keyboard characters only: no em or en dashes, middle dots, arrows, curly quotes, `…`, emojis or decorative symbols (`◆ ★ ➤ ▶ ✔`) in code, comments, commits, logs, docs, chat messages or scoreboards, unless the project already uses that exact symbol. READMEs have a few exceptions, listed in references/readme.md. The normal hyphen `-` is fine everywhere.
+- Keyboard characters only: no em or en dashes, middle dots, arrows, curly quotes, `…`, emojis or decorative symbols (`◆ ★ ➤ ▶ ✔`) in code, comments, commits, logs, docs, chat messages or scoreboards, unless the project already uses that exact symbol. In READMEs, ✔️ and ❌ are fine in compatibility tables. The normal hyphen `-` is fine everywhere.
 - No hype words ("seamless", "robust", "powerful", "leverage", "comprehensive"), no "..., ensuring X" tails, no "This commit adds". In chat: no "I hope this helps", no claims like "fully tested" or "no breaking changes" unless you checked.
 - Commits: match `git log`; otherwise Conventional Commits, lowercase imperative: `fix(scoreboard): remove battle bus line if everyone left`. Each commit builds and includes its tests. Versioning and details: [references/commits.md](references/commits.md).
-- READMEs only when the user asks to write or change one, or a new project needs one. Only then read [references/readme.md](references/readme.md) (and the toolbox it links); for any other task, skip both. Sized to what the project has to say, never with invented links, stats or features.
+- READMEs only when the user asks for one or a new project needs one. Sized to what the project has to say: a small plugin gets one screen of plain Markdown. Only true things, no invented links, stats or features. No emoji before headings, no "Why X?" section, no feature list where every bullet is a bold label, a colon and a full sentence: short bullets, a table or a paragraph instead. Install, one real usage example, commands or config, license. For a designed README (banners, badges, diagrams) the separate [ultimate-readme](https://github.com/maximjsx/ultimate-readme-skill) skill takes over when it is installed.
 
 ## Minecraft
 
